@@ -24,4 +24,4 @@ project
 .pixi/*
 !.pixi/config.toml
 smartsensor
-work
+workoutdir/
